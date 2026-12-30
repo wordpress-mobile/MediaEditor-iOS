@@ -2,5 +2,5 @@
 
 source 'https://rubygems.org'
 
-gem 'fastlane', '~> 2.241'
-gem 'rubocop', '~> 1.92'
+gem 'fastlane', '~> 2.243'
+gem 'rubocop', '~> 1.93'
